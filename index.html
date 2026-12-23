@@ -897,21 +897,15 @@
 
     // =========================================================
     // 1. CONFIGURACIÓN DE FIREBASE
-    // Reemplaza los valores de MANUAL_FIREBASE_CONFIG con los de
-    // tu proyecto en Firebase Console para publicar en GitHub Pages.
     // =========================================================
     const firebaseConfig = {
-  apiKey: "AIzaSyBWcy9wmItfFF7o5oc-gZf65cu56E4K1zY",
-  authDomain: "oportunidades-e6738.firebaseapp.com",
-  projectId: "oportunidades-e6738",
-  storageBucket: "oportunidades-e6738.firebasestorage.app",
-  messagingSenderId: "155361870673",
-  appId: "1:155361870673:web:4417494d502756eeb78970"
-};
-
-    const firebaseConfig = typeof __firebase_config !== 'undefined'
-      ? JSON.parse(__firebase_config)
-      : MANUAL_FIREBASE_CONFIG;
+      apiKey: "AIzaSyBWcy9wmItfFF7o5oc-gZf65cu56E4K1zY",
+      authDomain: "oportunidades-e6738.firebaseapp.com",
+      projectId: "oportunidades-e6738",
+      storageBucket: "oportunidades-e6738.firebasestorage.app",
+      messagingSenderId: "155361870673",
+      appId: "1:155361870673:web:4417494d502756eeb78970"
+    };
 
     // Constantes UI y límites Firestore
     const MAX_PHOTOS = 6;
